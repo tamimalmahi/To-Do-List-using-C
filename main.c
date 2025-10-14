@@ -1,6 +1,7 @@
 /*Tamim Al Mahi*/
 #include<stdio.h>
 #include<string.h>
+#include<stdlib.h>
 
 char todolist(char name1[100], char name2[100], char name3[100]);
 void printTask(char name1[100], char name2[100], char name3[100]);
@@ -130,6 +131,7 @@ char todolist(char name1[100], char name2[100], char name3[100]) {
 
 void printTask(char name1[100], char name2[100], char name3[100]) {
 
+    system("cls");
     for(int i = 0; i < 80; i++)
     printf("=");
 
